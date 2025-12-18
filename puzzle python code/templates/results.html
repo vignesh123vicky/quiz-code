@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Result - Puzzle Solving Challenge</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 400px;
+            margin: auto;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .feedback {
+            font-size: 1.2em;
+            margin-bottom: 20px;
+        }
+        .answer {
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #3498db;
+        }
+
+        .btn{
+            font-family: sans-serif;
+            background-color: greenyellow;
+            margin-top: 20px;
+            color: black;
+            font-size: 15px;
+            font-weight: bold;
+            height: 7vh;
+            width: 13vw;
+            border-width: 0px;
+            border-radius: 8px;
+            box-shadow: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Puzzle Result</h1>
+        <div class="feedback">{{ feedback }}</div>
+        <div class="answer">The correct answer is: {{ answer }}</div>
+        <a href="{{ url_for('home') }}">
+            <button class="btn"> back to puzzles</button></a>
+    </div>
+
+</body>
+</html>
